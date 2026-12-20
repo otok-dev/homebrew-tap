@@ -8,8 +8,8 @@
 class Otok < Formula
   desc "Build native libraries from source and hand them to your build"
   homepage "https://github.com/otok-dev/otok"
-  url "https://github.com/otok-dev/otok/releases/download/v0.8.4/otok-0.8.4.tar.gz"
-  sha256 "ce54261d6d58de6bd469873b6128f36345a5a48cb6f28a7cd60a9a218b11595c"
+  url "https://github.com/otok-dev/otok/releases/download/v0.8.5/otok-0.8.5.tar.gz"
+  sha256 "c35acffd84c58865a17d06391a4ce9e578e1922a0d44dc9122bd86469fcc8a3e"
   # with the Otok Output Exception (LICENSE-EXCEPTION), which is not in the SPDX list that Homebrew's license DSL takes
   license "GPL-3.0-only"
   head "https://github.com/otok-dev/otok.git", branch: "main"
